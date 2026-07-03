@@ -1259,8 +1259,6 @@ pub fn run() {
             commands::tas::compute_tag_centroids,
             commands::tas::get_tas_config,
             commands::tas::update_tas_config,
-            // AnkiConnect proxy (bypasses CORS for local AnkiConnect)
-            commands::anki_proxy::anki_connect_request,
         ])
         .run(tauri::generate_context!())
         .expect("error while running tauri application");
